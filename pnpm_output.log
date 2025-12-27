@@ -1,0 +1,2145 @@
+
+> @ start /app
+> pnpm dev
+
+
+> @ dev /app
+> turbo dev
+
+
+Attention:
+Turborepo now collects completely anonymous telemetry regarding usage.
+This information is used to shape the Turborepo roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://turborepo.com/docs/telemetry
+
+turbo 2.5.8
+
+• Packages in scope: @tabler/core, @tabler/docs, @tabler/preview
+• Running dev in 3 packages
+• Remote caching disabled
+@tabler/core:dev: cache bypass, force executing 361845bdcb17a872
+@tabler/docs:dev: cache bypass, force executing 0173d39f1537a2bf
+@tabler/preview:dev: cache bypass, force executing bce37ad1e3ee67f1
+@tabler/docs:dev:
+@tabler/docs:dev: > @tabler/docs@1.4.0 dev /app/docs
+@tabler/docs:dev: > pnpm run clean && pnpm run watch
+@tabler/docs:dev:
+@tabler/core:dev:
+@tabler/core:dev: > @tabler/core@1.4.0 dev /app/core
+@tabler/core:dev: > pnpm run clean && pnpm run copy && pnpm run watch
+@tabler/core:dev:
+@tabler/preview:dev:
+@tabler/preview:dev: > @tabler/preview@1.4.0 dev /app/preview
+@tabler/preview:dev: > pnpm run clean && pnpm run watch
+@tabler/preview:dev:
+@tabler/docs:dev:
+@tabler/docs:dev: > @tabler/docs@1.4.0 clean /app/docs
+@tabler/docs:dev: > shx rm -rf dist
+@tabler/docs:dev:
+@tabler/preview:dev:
+@tabler/preview:dev: > @tabler/preview@1.4.0 clean /app/preview
+@tabler/preview:dev: > shx rm -rf dist demo
+@tabler/preview:dev:
+@tabler/core:dev:
+@tabler/core:dev: > @tabler/core@1.4.0 clean /app/core
+@tabler/core:dev: > shx rm -rf dist demo
+@tabler/core:dev:
+@tabler/core:dev:
+@tabler/core:dev: > @tabler/core@1.4.0 copy /app/core
+@tabler/core:dev: > concurrently "pnpm run copy-img" "pnpm run copy-libs" "pnpm run copy-fonts"
+@tabler/core:dev:
+@tabler/docs:dev:
+@tabler/docs:dev: > @tabler/docs@1.4.0 watch /app/docs
+@tabler/docs:dev: > concurrently "pnpm run watch-html" "pnpm run watch-js" "pnpm run watch-css"
+@tabler/docs:dev:
+@tabler/preview:dev:
+@tabler/preview:dev: > @tabler/preview@1.4.0 watch /app/preview
+@tabler/preview:dev: > concurrently "pnpm run watch-html" "pnpm run watch-css" "pnpm run watch-js"
+@tabler/preview:dev:
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] > @tabler/core@1.4.0 copy-img /app/core
+@tabler/core:dev: [0] > shx mkdir -p dist/img && shx cp -rf img/* dist/img
+@tabler/core:dev: [0]
+@tabler/core:dev: [2]
+@tabler/core:dev: [2] > @tabler/core@1.4.0 copy-fonts /app/core
+@tabler/core:dev: [2] > shx mkdir -p dist/fonts && shx cp -rf fonts/* dist/fonts
+@tabler/core:dev: [2]
+@tabler/docs:dev: [0]
+@tabler/docs:dev: [0] > @tabler/docs@1.4.0 watch-html /app/docs
+@tabler/docs:dev: [0] > cross-env NODE_ENV=development eleventy --serve --port=3010
+@tabler/docs:dev: [0]
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [2] > @tabler/docs@1.4.0 watch-css /app/docs
+@tabler/docs:dev: [2] > nodemon --watch scss/ --ext scss --exec "pnpm run css"
+@tabler/docs:dev: [2]
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1] > @tabler/preview@1.4.0 watch-css /app/preview
+@tabler/preview:dev: [1] > nodemon --watch scss/ --ext scss --exec "pnpm run css"
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [0]
+@tabler/preview:dev: [0] > @tabler/preview@1.4.0 watch-html /app/preview
+@tabler/preview:dev: [0] > cross-env NODE_ENV=development eleventy --serve --port=3000 --watch --incremental
+@tabler/preview:dev: [0]
+@tabler/docs:dev: [1]
+@tabler/docs:dev: [1] > @tabler/docs@1.4.0 watch-js /app/docs
+@tabler/docs:dev: [1] > nodemon --watch js/ --ext js --exec "pnpm run js"
+@tabler/docs:dev: [1]
+@tabler/core:dev: [0] pnpm run copy-img exited with code 0
+@tabler/preview:dev: [2]
+@tabler/preview:dev: [2] > @tabler/preview@1.4.0 watch-js /app/preview
+@tabler/preview:dev: [2] > nodemon --watch js/ --ext js --exec "pnpm run js"
+@tabler/preview:dev: [2]
+@tabler/preview:dev: [1] [33m[nodemon] 3.1.10[39m
+@tabler/preview:dev: [1] [33m[nodemon] to restart at any time, enter `rs`[39m
+@tabler/preview:dev: [1] [33m[nodemon] watching path(s): scss/**/*[39m
+@tabler/preview:dev: [1] [33m[nodemon] watching extensions: scss[39m
+@tabler/preview:dev: [1] [32m[nodemon] starting `pnpm run css`[39m
+@tabler/core:dev: [1]
+@tabler/core:dev: [1] > @tabler/core@1.4.0 copy-libs /app/core
+@tabler/core:dev: [1] > node .build/copy-libs.mjs
+@tabler/core:dev: [1]
+@tabler/docs:dev: [2] [33m[nodemon] 3.1.10[39m
+@tabler/docs:dev: [2] [33m[nodemon] to restart at any time, enter `rs`[39m
+@tabler/docs:dev: [2] [33m[nodemon] watching path(s): scss/**/*[39m
+@tabler/docs:dev: [2] [33m[nodemon] watching extensions: scss[39m
+@tabler/docs:dev: [2] [32m[nodemon] starting `pnpm run css`[39m
+@tabler/core:dev: [2] pnpm run copy-fonts exited with code 0
+@tabler/docs:dev: [1] [33m[nodemon] 3.1.10[39m
+@tabler/docs:dev: [1] [33m[nodemon] to restart at any time, enter `rs`[39m
+@tabler/docs:dev: [1] [33m[nodemon] watching path(s): js/**/*[39m
+@tabler/docs:dev: [1] [33m[nodemon] watching extensions: js[39m
+@tabler/docs:dev: [1] [32m[nodemon] starting `pnpm run js`[39m
+@tabler/preview:dev: [2] [33m[nodemon] 3.1.10[39m
+@tabler/preview:dev: [2] [33m[nodemon] to restart at any time, enter `rs`[39m
+@tabler/preview:dev: [2] [33m[nodemon] watching path(s): js/**/*[39m
+@tabler/preview:dev: [2] [33m[nodemon] watching extensions: js[39m
+@tabler/preview:dev: [2] [32m[nodemon] starting `pnpm run js`[39m
+@tabler/core:dev: [1] Successfully copied imask
+@tabler/core:dev: [1] Successfully copied autosize
+@tabler/core:dev: [1] Successfully copied apexcharts
+@tabler/core:dev: [1] Successfully copied nouislider
+@tabler/core:dev: [1] Successfully copied countup.js
+@tabler/core:dev: [1] Successfully copied list.js
+@tabler/core:dev: [1] Successfully copied sortablejs
+@tabler/core:dev: [1] Successfully copied litepicker
+@tabler/core:dev: [1] Successfully copied tom-select
+@tabler/core:dev: [1] Successfully copied jsvectormap
+@tabler/core:dev: [1] Successfully copied fslightbox
+@tabler/core:dev: [1] Successfully copied hugerte
+@tabler/core:dev: [1] Successfully copied plyr
+@tabler/core:dev: [1] Successfully copied dropzone
+@tabler/core:dev: [1] Successfully copied star-rating.js
+@tabler/core:dev: [1] Successfully copied @melloware/coloris
+@tabler/core:dev: [1] Successfully copied typed.js
+@tabler/core:dev: [1] Successfully copied signature_pad
+@tabler/core:dev: [1] Successfully copied clipboard
+@tabler/core:dev: [1] Successfully copied fullcalendar
+@tabler/core:dev: [1] Successfully copied @hotwired/turbo
+@tabler/core:dev: [1] Successfully copied driver.js
+@tabler/core:dev: [1] pnpm run copy-libs exited with code 0
+@tabler/docs:dev: [0] ELEVENTY CONFIG additionalWatchTargets {
+@tabler/docs:dev: [0]   output: 'dist',
+@tabler/docs:dev: [0]   input: 'pages',
+@tabler/docs:dev: [0]   layouts: '../../shared/layouts',
+@tabler/docs:dev: [0]   includes: '../../shared/includes',
+@tabler/docs:dev: [0]   data: '../../shared/data'
+@tabler/docs:dev: [0] }
+@tabler/docs:dev: [0] currentDir /app/shared/e11ty
+@tabler/preview:dev: [0] ELEVENTY CONFIG additionalWatchTargets {
+@tabler/preview:dev: [0]   output: 'dist',
+@tabler/preview:dev: [0]   input: 'pages',
+@tabler/preview:dev: [0]   layouts: '../../shared/layouts',
+@tabler/preview:dev: [0]   includes: '../../shared/includes',
+@tabler/preview:dev: [0]   data: '../../shared/data'
+@tabler/preview:dev: [0] }
+@tabler/preview:dev: [0] currentDir /app/shared/e11ty
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1] > @tabler/preview@1.4.0 css /app/preview
+@tabler/preview:dev: [1] > pnpm run css-compile && pnpm run css-prefix && pnpm run css-minify
+@tabler/preview:dev: [1]
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [2] > @tabler/docs@1.4.0 css /app/docs
+@tabler/docs:dev: [2] > pnpm run css-compile && pnpm run css-prefix && pnpm run css-minify
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [1]
+@tabler/docs:dev: [1] > @tabler/docs@1.4.0 js /app/docs
+@tabler/docs:dev: [1] > pnpm run js-compile && pnpm run js-minify
+@tabler/docs:dev: [1]
+@tabler/preview:dev: [2]
+@tabler/preview:dev: [2] > @tabler/preview@1.4.0 js /app/preview
+@tabler/preview:dev: [2] > pnpm run js-compile && pnpm run js-minify
+@tabler/preview:dev: [2]
+@tabler/core:dev:
+@tabler/core:dev: > @tabler/core@1.4.0 watch /app/core
+@tabler/core:dev: > concurrently "pnpm run watch-css" "pnpm run watch-js"
+@tabler/core:dev:
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1] > @tabler/preview@1.4.0 css-compile /app/preview
+@tabler/preview:dev: [1] > sass scss/:dist/preview/css/ --no-source-map --load-path=node_modules
+@tabler/preview:dev: [1]
+@tabler/docs:dev: [1]
+@tabler/docs:dev: [1] > @tabler/docs@1.4.0 js-compile /app/docs
+@tabler/docs:dev: [1] > rollup --config .build/rollup.config.mjs --sourcemap
+@tabler/docs:dev: [1]
+@tabler/preview:dev: [2]
+@tabler/preview:dev: [2] > @tabler/preview@1.4.0 js-compile /app/preview
+@tabler/preview:dev: [2] > rollup --config .build/rollup.config.mjs --sourcemap
+@tabler/preview:dev: [2]
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [2] > @tabler/docs@1.4.0 css-compile /app/docs
+@tabler/docs:dev: [2] > sass scss/:dist/css/ --no-source-map --load-path=./node_modules
+@tabler/docs:dev: [2]
+@tabler/preview:dev: [1] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1]   ╷
+@tabler/preview:dev: [1] 3 │ @import "highlight";
+@tabler/preview:dev: [1]   │         ^^^^^^^^^^^
+@tabler/preview:dev: [1]   ╵
+@tabler/preview:dev: [1]     scss/demo.scss 3:9  root stylesheet
+@tabler/preview:dev: [1]
+@tabler/core:dev: [1]
+@tabler/core:dev: [1] > @tabler/core@1.4.0 watch-js /app/core
+@tabler/core:dev: [1] > nodemon --watch js/ --ext js --exec "pnpm run js-compile"
+@tabler/core:dev: [1]
+@tabler/docs:dev: [1] [36m
+@tabler/docs:dev: [1] [1m/app/docs/js/docs.js[22m → [1mdist/js[22m...[39m
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] > @tabler/core@1.4.0 watch-css /app/core
+@tabler/core:dev: [0] > nodemon --watch scss/ --ext scss --exec "pnpm run css-compile && pnpm run css-prefix"
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [33m[nodemon] 3.1.10[39m
+@tabler/core:dev: [1] [33m[nodemon] to restart at any time, enter `rs`[39m
+@tabler/core:dev: [1] [33m[nodemon] watching path(s): js/**/*[39m
+@tabler/core:dev: [1] [33m[nodemon] watching extensions: js[39m
+@tabler/core:dev: [1] [32m[nodemon] starting `pnpm run js-compile`[39m
+@tabler/preview:dev: [2] [36m
+@tabler/preview:dev: [2] [1m/app/preview/js/demo.js[22m → [1mdist/preview/js[22m...[39m
+@tabler/core:dev: [0] [33m[nodemon] 3.1.10[39m
+@tabler/core:dev: [0] [33m[nodemon] to restart at any time, enter `rs`[39m
+@tabler/core:dev: [0] [33m[nodemon] watching path(s): scss/**/*[39m
+@tabler/core:dev: [0] [33m[nodemon] watching extensions: scss[39m
+@tabler/core:dev: [0] [32m[nodemon] starting `pnpm run css-compile && pnpm run css-prefix`[39m
+@tabler/preview:dev: [2] [32mcreated [1mdist/preview/js[22m in [1m406ms[22m[39m
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1] > @tabler/preview@1.4.0 css-prefix /app/preview
+@tabler/preview:dev: [1] > postcss --config .build/postcss.config.mjs --replace "dist/preview/css/*.css" "!dist/preview/css/*.rtl*.css" "!dist/preview/css/*.min.css"
+@tabler/preview:dev: [1]
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] > @tabler/core@1.4.0 css-compile /app/core
+@tabler/core:dev: [0] > sass --no-source-map --load-path=node_modules --style expanded scss/:dist/css/
+@tabler/core:dev: [0]
+@tabler/core:dev: [1]
+@tabler/core:dev: [1] > @tabler/core@1.4.0 js-compile /app/core
+@tabler/core:dev: [1] > concurrently "pnpm run js-compile-standalone" "pnpm run js-compile-standalone-esm" "pnpm run js-compile-theme" "pnpm run js-compile-theme-esm"
+@tabler/core:dev: [1]
+@tabler/preview:dev: [2]
+@tabler/preview:dev: [2] > @tabler/preview@1.4.0 js-minify /app/preview
+@tabler/preview:dev: [2] > pnpm run js-minify-demo
+@tabler/preview:dev: [2]
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [2] > @tabler/docs@1.4.0 css-prefix /app/docs
+@tabler/docs:dev: [2] > postcss --config .build/postcss.config.mjs --replace "dist/css/*.css" "!dist/css/*.rtl*.css" "!dist/css/*.min.css"
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [1] [32mcreated [1mdist/js[22m in [1m4.2s[22m[39m
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'ui/flags';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'mixins';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 1:9       @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1     @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'variables';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 2:9       @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1     @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'variables-dark';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 3:9       @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1     @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 4 │ @import 'maps';
+@tabler/core:dev: [0]   │         ^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 4:9       @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1     @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1                            @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1                             @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9                          root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1                              @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9                           root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1                              @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9                           root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_flags.scss 2:1                              @import
+@tabler/core:dev: [0]     scss/tabler-flags.scss 1:9                           root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] WARNING: 33 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'config';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'variables';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 2:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'utilities-marketing';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 3:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 5 │ @import 'marketing/core';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 5:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 6 │ @import 'marketing/hero';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 6:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @import
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 1:9                     root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @import
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 1:9                      root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 1:9                       root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 1:9                       root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-marketing.scss 1:9                       root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [1]
+@tabler/core:dev: [1] [1] > @tabler/core@1.4.0 js-compile-standalone-esm /app/core
+@tabler/core:dev: [1] [1] > rollup --environment ESM:true --config .build/rollup.config.mjs --sourcemap
+@tabler/core:dev: [1] [1]
+@tabler/docs:dev: [2]
+@tabler/docs:dev: [2] > @tabler/docs@1.4.0 css-minify /app/docs
+@tabler/docs:dev: [2] > cleancss -O1 --format breakWith=lf --with-rebase --source-map --source-map-inline-sources --output dist/css/ --batch --batch-suffix ".min" "dist/css/*.css" "!dist/css/*.min.css" "!dist/css/*rtl*.css"
+@tabler/docs:dev: [2]
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [1] > @tabler/preview@1.4.0 css-minify /app/preview
+@tabler/preview:dev: [1] > cleancss -O1 --format breakWith=lf --with-rebase --source-map --source-map-inline-sources --output dist/preview/css/ --batch --batch-suffix ".min" "dist/preview/css/*.css" "!dist/preview/css/*.min.css" "!dist/preview/css/*rtl*.css"
+@tabler/preview:dev: [1]
+@tabler/preview:dev: [2]
+@tabler/preview:dev: [2] > @tabler/preview@1.4.0 js-minify-demo /app/preview
+@tabler/preview:dev: [2] > terser --compress passes=2 --mangle --comments "/^!/" --source-map "content=dist/preview/js/demo.js.map,includeSources,url=demo.min.js.map" --output dist/preview/js/demo.min.js dist/preview/js/demo.js
+@tabler/preview:dev: [2]
+@tabler/docs:dev: [1]
+@tabler/docs:dev: [1] > @tabler/docs@1.4.0 js-minify /app/docs
+@tabler/docs:dev: [1] > pnpm run js-minify-docs
+@tabler/docs:dev: [1]
+@tabler/core:dev: [0] WARNING: 71 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'mixins';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 1:9          @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1     @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'variables';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 2:9          @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1     @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'variables-dark';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 3:9          @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1     @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 4 │ @import 'maps';
+@tabler/core:dev: [0]   │         ^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 4:9          @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1     @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 5 │ @import 'utilities';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 5:9          @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1     @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1                         @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1                      root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1                          @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1                       root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1                           @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1                        root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1                           @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1                        root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_payments.scss 2:1                           @forward
+@tabler/core:dev: [0]     scss/tabler-payments.scss 1:1                        root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] WARNING: 32 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'props';
+@tabler/core:dev: [0]   │         ^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'config';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_props.scss 2:9        @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'mixins';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 1:9       @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9        @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'variables';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 2:9       @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9        @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'variables-dark';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 3:9       @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9        @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [2]
+@tabler/core:dev: [1] [2] > @tabler/core@1.4.0 js-compile-theme /app/core
+@tabler/core:dev: [1] [2] > rollup --environment THEME:true --config .build/rollup.config.mjs --sourcemap
+@tabler/core:dev: [1] [2]
+@tabler/preview:dev: [1] [32m[nodemon] clean exit - waiting for changes before restart[39m
+@tabler/core:dev: [1] [0]
+@tabler/core:dev: [1] [0] > @tabler/core@1.4.0 js-compile-standalone /app/core
+@tabler/core:dev: [1] [0] > rollup --config .build/rollup.config.mjs --sourcemap
+@tabler/core:dev: [1] [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9                               @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9                                @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9                          root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9                                 @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9                           root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9                                 @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9                           root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/_props.scss 2:9                                 @import
+@tabler/core:dev: [0]     scss/tabler-props.scss 1:9                           root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9966998221, "primary", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.8340685261, "secondary", 2
+@tabler/preview:dev: [2] [32m[nodemon] clean exit - waiting for changes before restart[39m
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.744214438, "success", 2
+@tabler/docs:dev: [2] [32m[nodemon] clean exit - waiting for changes before restart[39m
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.054658488, "info", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.1337781346, "warning", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.6634147121, "danger", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 1.0450064159, "light", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 14.6754421152, "dark", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.8340685261, "muted", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9966998221, "blue", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.054658488, "azure", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9803768409, "indigo", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.846789745, "purple", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.6162904229, "pink", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.6634147121, "red", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.0445921179, "orange", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.1337781346, "yellow", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.4390645031, "lime", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.744214438, "green", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.1152505638, "teal", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.0449294124, "cyan", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 21, "x", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.2339488178, "facebook", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.825477215, "twitter", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 5.6865176098, "linkedin", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.0310902249, "google", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.9984767708, "youtube", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.3320732882, "vimeo", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.5629371469, "dribbble", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 17.8856443005, "github", 2
+@tabler/core:dev: [1] [1] [36m
+@tabler/core:dev: [1] [1] [1m/app/core/js/tabler.js[22m → [1mdist/js/tabler.esm.js[22m...[39m
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.0402560337, "instagram", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 6.5312187274, "pinterest", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.930282037, "vk", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 1.9746872923, "rss", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 5.4993832834, "flickr", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 6.8200754963, "bitbucket", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9966998221, "tabler", 2
+@tabler/core:dev: [1] [3]
+@tabler/core:dev: [1] [3] > @tabler/core@1.4.0 js-compile-theme-esm /app/core
+@tabler/core:dev: [1] [3] > rollup --environment THEME:true --environment ESM:true --config .build/rollup.config.mjs --sourcemap
+@tabler/core:dev: [1] [3]
+@tabler/core:dev: [0] WARNING: 34 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'ui/social';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'mixins';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 1:9         @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1      @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'variables';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 2:9         @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1      @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'variables-dark';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 3:9         @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1      @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 4 │ @import 'maps';
+@tabler/core:dev: [0]   │         ^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 4:9         @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1      @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1                           @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9                       root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1                            @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9                        root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1                             @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1                             @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @use
+@tabler/core:dev: [0]     scss/ui/_social.scss 2:1                             @import
+@tabler/core:dev: [0]     scss/tabler-socials.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] WARNING: 33 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'config';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'mixins';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 1:9        @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'variables';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 2:9        @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'variables-dark';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 3:9        @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 4 │ @import 'maps';
+@tabler/core:dev: [0]   │         ^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_config.scss 4:9        @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9                        root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9                          root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9                          root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-themes.scss 1:9                          root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [0] [36m
+@tabler/core:dev: [1] [0] [1m/app/core/js/tabler.js[22m → [1mdist/js/tabler.js[22m...[39m
+@tabler/core:dev: [0] WARNING: 33 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'config';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 3 │ @import 'vendor/nouislider';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 3:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 4 │ @import 'vendor/litepicker';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 4:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 5 │ @import 'vendor/tom-select';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 5:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 6 │ @import 'vendor/apexcharts';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 6:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [2] [36m
+@tabler/core:dev: [1] [2] [1m/app/core/js/tabler-theme.js[22m → [1mdist/js/tabler-theme.js[22m...[39m
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @import
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 1:9                       root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @import
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 1:9                        root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/tabler-vendors.scss 1:9                         root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] WARNING: 52 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'core';
+@tabler/core:dev: [0]   │         ^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/tabler.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 1 │ @import 'config';
+@tabler/core:dev: [0]   │         ^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_core.scss 1:9   @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 2 │ @import 'bootstrap-components';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_core.scss 2:9   @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 4 │ @import 'props';
+@tabler/core:dev: [0]   │         ^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_core.scss 4:9   @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]   ╷
+@tabler/core:dev: [0] 6 │ @import 'fonts/webfonts';
+@tabler/core:dev: [0]   │         ^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]   ╵
+@tabler/core:dev: [0]     scss/_core.scss 6:9   @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9  root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use meta.type-of instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 33 │ @if type-of($rfs-factor) != number or $rfs-factor <= 1 {
+@tabler/core:dev: [0]    │     ^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 33:5  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                    @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                    @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                              @import
+@tabler/core:dev: [0]     scss/_core.scss 1:9                                @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9                               root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 53 │ $rfs-base-value-unit: unit($rfs-base-value);
+@tabler/core:dev: [0]    │                       ^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 53:23  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                     @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                     @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                               @import
+@tabler/core:dev: [0]     scss/_core.scss 1:9                                 @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9                                root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 83 │   $dividend-unit: unit($dividend);
+@tabler/core:dev: [0]    │                   ^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 83:19   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/_core.scss 1:9                                  @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9                                 root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use math.unit instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 84 │   $divisor-unit: unit($divisor);
+@tabler/core:dev: [0]    │                  ^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 84:18   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/_core.scss 1:9                                  @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9                                 root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+@tabler/core:dev: [0] Use map.has-key instead.
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] More info and automated migrator: https://sass-lang.com/d/import
+@tabler/core:dev: [0]
+@tabler/core:dev: [0]    ╷
+@tabler/core:dev: [0] 91 │   @if ($dividend-unit != $divisor-unit and map-has-key($unit-map, $dividend-unit)) {
+@tabler/core:dev: [0]    │                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+@tabler/core:dev: [0]    ╵
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 91:44   divide()
+@tabler/core:dev: [0]     node_modules/bootstrap/scss/vendor/_rfs.scss 102:44  @import
+@tabler/core:dev: [0]     bootstrap/scss/_mixins.scss 6:9                      @import
+@tabler/core:dev: [0]     scss/_bootstrap-config.scss 5:9                      @import
+@tabler/core:dev: [0]     scss/_config.scss 7:9                                @import
+@tabler/core:dev: [0]     scss/_core.scss 1:9                                  @import
+@tabler/core:dev: [0]     scss/tabler.scss 1:9                                 root stylesheet
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [2] [32mcreated [1mdist/js/tabler-theme.js[22m in [1m398ms[22m[39m
+@tabler/core:dev: [1] [3] [36m
+@tabler/core:dev: [1] [3] [1m/app/core/js/tabler-theme.js[22m → [1mdist/js/tabler-theme.esm.js[22m...[39m
+@tabler/core:dev: [1] [2] pnpm run js-compile-theme exited with code 0
+@tabler/docs:dev: [1]
+@tabler/docs:dev: [1] > @tabler/docs@1.4.0 js-minify-docs /app/docs
+@tabler/docs:dev: [1] > terser --compress passes=2 --mangle --comments "/^!/" --source-map "content=dist/js/docs.js.map,includeSources,url=docs.min.js.map" --output dist/js/docs.min.js dist/js/docs.js
+@tabler/docs:dev: [1]
+@tabler/core:dev: [1] [3] [32mcreated [1mdist/js/tabler-theme.esm.js[22m in [1m353ms[22m[39m
+@tabler/core:dev: [1] [3] pnpm run js-compile-theme-esm exited with code 0
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9966998221, "primary", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.8340685261, "secondary", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.744214438, "success", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.054658488, "info", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.1337781346, "warning", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.6634147121, "danger", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 1.0450064159, "light", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 14.6754421152, "dark", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.8340685261, "muted", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9966998221, "blue", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.054658488, "azure", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9803768409, "indigo", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.846789745, "purple", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.6162904229, "pink", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.6634147121, "red", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.0445921179, "orange", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.1337781346, "yellow", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.4390645031, "lime", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.744214438, "green", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.1152505638, "teal", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.0449294124, "cyan", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 21, "x", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.2339488178, "facebook", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.825477215, "twitter", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 5.6865176098, "linkedin", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.0310902249, "google", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.9984767708, "youtube", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 2.3320732882, "vimeo", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.5629371469, "dribbble", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 17.8856443005, "github", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.0402560337, "instagram", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 6.5312187274, "pinterest", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 3.930282037, "vk", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 1.9746872923, "rss", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 5.4993832834, "flickr", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 6.8200754963, "bitbucket", 2
+@tabler/core:dev: [0] scss/_props.scss:35 DEBUG: 4.9966998221, "tabler", 2
+@tabler/core:dev: [1] [1] [32mcreated [1mdist/js/tabler.esm.js[22m in [1m4.3s[22m[39m
+@tabler/core:dev: [1] [1] pnpm run js-compile-standalone-esm exited with code 0
+@tabler/core:dev: [0] WARNING: 232 repetitive deprecation warnings omitted.
+@tabler/core:dev: [0] Run in verbose mode to see all warnings.
+@tabler/core:dev: [0]
+@tabler/core:dev: [1] [0] [32mcreated [1mdist/js/tabler.js[22m in [1m4.6s[22m[39m
+@tabler/core:dev: [1] [0] pnpm run js-compile-standalone exited with code 0
+@tabler/docs:dev: [1] [32m[nodemon] clean exit - waiting for changes before restart[39m
+@tabler/core:dev: [1] [32m[nodemon] clean exit - waiting for changes before restart[39m
+@tabler/core:dev: [0]
+@tabler/core:dev: [0] > @tabler/core@1.4.0 css-prefix /app/core
+@tabler/core:dev: [0] > postcss --config .build/postcss.config.mjs --replace "dist/css/*.css" "!dist/css/*.rtl*.css" "!dist/css/*.min.css"
+@tabler/core:dev: [0]
+@tabler/preview:dev: [0] [11ty] Writing ./dist/robots.txt from ./pages/robots.liquid
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sitemap.xml from ./pages/sitemap.liquid
+@tabler/preview:dev: [0] [11ty] Writing ./dist/docs/index.html from ./pages/docs/index.html (liquid)
+@tabler/core:dev: [0] Browserslist: browsers data (caniuse-lite) is 8 months old. Please run:
+@tabler/core:dev: [0]   npx update-browserslist-db@latest
+@tabler/core:dev: [0]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/plugins/figma/index.html from ./content/icons/plugins/figma.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/index.html from ./content/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/index.html from ./content/emails/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/index.html from ./content/illustrations/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/contents/index.html from ./content/emails/introduction/contents.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/webfont/index.html from ./content/icons/libraries/webfont.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/plugins/index.html from ./content/icons/plugins/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/svg/index.html from ./content/icons/static-files/svg.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/eps/index.html from ./content/icons/static-files/eps.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/contents/index.html from ./content/illustrations/introduction/contents.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/source-html/index.html from ./content/emails/introduction/source-html.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/base/colors/index.html from ./content/ui/base/colors.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/alerts/index.html from ./content/ui/components/alerts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/preact/index.html from ./content/icons/libraries/preact.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/base/typography/index.html from ./content/ui/base/typography.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/license/index.html from ./content/illustrations/introduction/license.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-validation/index.html from ./content/ui/forms/form-validation.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/installation/index.html from ./content/ui/getting-started/installation.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/license/index.html from ./content/ui/getting-started/license.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/navbars/index.html from ./content/ui/layout/navbars.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/page-layouts/index.html from ./content/ui/layout/page-layouts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/borders/index.html from ./content/ui/utilities/borders.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/visually-hidden/index.html from ./content/ui/utilities/visually-hidden.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-elements/index.html from ./content/ui/forms/form-elements.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/wysiwyg/index.html from ./content/ui/components/wysiwyg.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/social-icons/index.html from ./content/ui/plugins/social-icons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/flags/index.html from ./content/ui/plugins/flags.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/react/index.html from ./content/icons/libraries/react.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/vue/index.html from ./content/icons/libraries/vue.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/svelte/index.html from ./content/icons/libraries/svelte.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/png/index.html from ./content/icons/static-files/png.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/pdf/index.html from ./content/icons/static-files/pdf.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/customization/index.html from ./content/illustrations/introduction/customization.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/solidjs/index.html from ./content/icons/libraries/solidjs.md (liquid)
+@tabler/core:dev: [0] [32m[nodemon] clean exit - waiting for changes before restart[39m
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/breadcrumb/index.html from ./content/ui/components/breadcrumb.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/base/index.html from ./content/ui/base/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/icons/index.html from ./content/ui/components/icons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/avatars/index.html from ./content/ui/components/avatars.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/compiled-html/index.html from ./content/emails/introduction/compiled-html.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/buttons/index.html from ./content/ui/components/buttons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/offcanvas/index.html from ./content/ui/components/offcanvas.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/progress/index.html from ./content/ui/components/progress.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/carousel/index.html from ./content/ui/components/carousel.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/segmented-control/index.html from ./content/ui/components/segmented-control.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/steps/index.html from ./content/ui/components/steps.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/statuses/index.html from ./content/ui/components/statuses.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/pagination/index.html from ./content/ui/components/pagination.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/popover/index.html from ./content/ui/components/popover.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tables/index.html from ./content/ui/components/tables.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/placeholder/index.html from ./content/ui/components/placeholder.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/timelines/index.html from ./content/ui/components/timelines.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/switch-icon/index.html from ./content/ui/components/switch-icon.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tabs/index.html from ./content/ui/components/tabs.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/toasts/index.html from ./content/ui/components/toasts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tooltips/index.html from ./content/ui/components/tooltips.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-fieldset/index.html from ./content/ui/forms/form-fieldset.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-selectboxes/index.html from ./content/ui/forms/form-selectboxes.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/preview/index.html from ./content/illustrations/introduction/preview.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-helpers/index.html from ./content/ui/forms/form-helpers.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/datagrid/index.html from ./content/ui/components/datagrid.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/customize/index.html from ./content/ui/getting-started/customize.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in-cover.html from ./pages/sign-in-cover.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/spinners/index.html from ./content/ui/components/spinners.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tracking/index.html from ./content/ui/components/tracking.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-color-check/index.html from ./content/ui/forms/form-color-check.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/page-loader.html from ./pages/page-loader.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/download/index.html from ./content/ui/getting-started/download.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/faq/index.html from ./content/ui/getting-started/faq.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/navs-tabs/index.html from ./content/ui/layout/navs-tabs.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/modals/index.html from ./content/ui/components/modals.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/page-headers/index.html from ./content/ui/layout/page-headers.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/browser-support/index.html from ./content/ui/getting-started/browser-support.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/references/index.html from ./content/ui/getting-started/references.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/margins/index.html from ./content/ui/utilities/margins.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/interactions/index.html from ./content/ui/utilities/interactions.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/dropzone/index.html from ./content/ui/components/dropzone.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/cards/index.html from ./content/ui/components/cards.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/inline-player/index.html from ./content/ui/components/inline-player.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/vector-maps/index.html from ./content/ui/components/vector-maps.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/autosize/index.html from ./content/ui/components/autosize.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/payments/index.html from ./content/ui/plugins/payments.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/how-to-contribute/index.html from ./content/ui/getting-started/how-to-contribute.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/vertical-align/index.html from ./content/ui/utilities/vertical-align.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/countup/index.html from ./content/ui/components/countup.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/range-slider/index.html from ./content/ui/components/range-slider.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/cursors/index.html from ./content/ui/utilities/cursors.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/divider/index.html from ./content/ui/components/divider.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/dropdowns/index.html from ./content/ui/components/dropdowns.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/charts/index.html from ./content/ui/components/charts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/ribbons/index.html from ./content/ui/components/ribbons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-input-mask/index.html from ./content/ui/forms/form-input-mask.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-image-check/index.html from ./content/ui/forms/form-image-check.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/badges/index.html from ./content/ui/components/badges.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/onboarding.html from ./pages/onboarding.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/empty/index.html from ./content/ui/components/empty.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/index.html from ./content/emails/introduction/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/index.html from ./content/icons/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/index.html from ./content/ui/plugins/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/index.html from ./content/icons/static-files/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/index.html from ./content/illustrations/introduction/index.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in-illustration.html from ./pages/sign-in-illustration.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/index.html from ./content/ui/layout/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/index.html from ./content/icons/libraries/index.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/auth-lock.html from ./pages/auth-lock.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/forgot-password.html from ./pages/forgot-password.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/2-step-verification.html from ./pages/2-step-verification.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/index.html from ./content/ui/utilities/index.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in.html from ./pages/sign-in.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/index.html from ./content/ui/index.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/trial-ended.html from ./pages/trial-ended.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-up.html from ./pages/sign-up.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/wizard.html from ./pages/wizard.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in-link.html from ./pages/sign-in-link.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/terms-of-service.html from ./pages/terms-of-service.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/index.html from ./content/ui/getting-started/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/index.html from ./content/ui/forms/index.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pay.html from ./pages/pay.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/2-step-verification-code.html from ./pages/2-step-verification-code.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/index.html from ./content/ui/components/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Wrote 104 files in 26.08 seconds (250.8ms each, v3.1.0)
+@tabler/docs:dev: [0] [11ty] Watching...
+@tabler/docs:dev: [0] [11ty] Server at http://localhost:3010/
+@tabler/preview:dev: [0] [11ty] Writing ./dist/error-500.html from ./pages/error-500.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/error-404.html from ./pages/error-404.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/error-maintenance.html from ./pages/error-maintenance.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/testimonials.html from ./pages/marketing/testimonials.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/pricing.html from ./pages/marketing/pricing.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/real-estate.html from ./pages/marketing/real-estate.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/about.html from ./pages/marketing/about.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/index.html from ./pages/marketing/index.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/hero.html from ./pages/marketing/hero.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/text.html from ./pages/marketing/text.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/map-fullsize.html from ./pages/map-fullsize.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/card-actions.html from ./pages/card-actions.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/badges.html from ./pages/badges.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/buttons.html from ./pages/buttons.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/cards-masonry.html from ./pages/cards-masonry.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/dashboard-crypto.html from ./pages/dashboard-crypto.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/charts.html from ./pages/charts.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/cards.html from ./pages/cards.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/form-elements.html from ./pages/form-elements.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/carousel.html from ./pages/carousel.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/avatars.html from ./pages/avatars.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/datatables.html from ./pages/datatables.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/email-inbox.html from ./pages/email-inbox.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/dropzone.html from ./pages/dropzone.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/logs.html from ./pages/logs.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/datagrid.html from ./pages/datagrid.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/license.html from ./pages/license.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/chat.html from ./pages/chat.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/fullcalendar.html from ./pages/fullcalendar.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/dropdowns.html from ./pages/dropdowns.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/alerts.html from ./pages/alerts.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/blank.html from ./pages/blank.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/lightbox.html from ./pages/lightbox.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/card-gradients.html from ./pages/card-gradients.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/cookie-banner.html from ./pages/cookie-banner.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/payment-providers.html from ./pages/payment-providers.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/colorpicker.html from ./pages/colorpicker.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/activity.html from ./pages/activity.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/all-elements.html from ./pages/all-elements.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/icons.html from ./pages/icons.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/music.html from ./pages/music.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/illustrations.html from ./pages/illustrations.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/lists.html from ./pages/lists.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tabs.html from ./pages/tabs.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/inline-player.html from ./pages/inline-player.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pagination.html from ./pages/pagination.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/colors.html from ./pages/colors.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/emails.html from ./pages/emails.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pricing-table.html from ./pages/pricing-table.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/progress.html from ./pages/progress.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/segmented-control.html from ./pages/segmented-control.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/scroll-spy.html from ./pages/scroll-spy.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tables.html from ./pages/tables.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/signatures.html from ./pages/signatures.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/maps-vector.html from ./pages/maps-vector.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/toasts.html from ./pages/toasts.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tour.html from ./pages/tour.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/navigation.html from ./pages/navigation.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/settings-plan.html from ./pages/settings-plan.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/offcanvas.html from ./pages/offcanvas.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sortable.html from ./pages/sortable.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/turbo-loader.html from ./pages/turbo-loader.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/widgets.html from ./pages/widgets.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tags.html from ./pages/tags.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/search-results.html from ./pages/search-results.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/stars-rating.html from ./pages/stars-rating.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/photogrid.html from ./pages/photogrid.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/flags.html from ./pages/flags.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/form-layout.html from ./pages/form-layout.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/wysiwyg.html from ./pages/wysiwyg.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/placeholder.html from ./pages/placeholder.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/settings.html from ./pages/settings.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/social-icons.html from ./pages/social-icons.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tasks-list.html from ./pages/tasks-list.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/maps.html from ./pages/maps.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/empty.html from ./pages/empty.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/typography.html from ./pages/typography.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/text-features.html from ./pages/text-features.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/modals.html from ./pages/modals.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pricing.html from ./pages/pricing.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/accordion.html from ./pages/accordion.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/steps.html from ./pages/steps.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/changelog.html from ./pages/changelog.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/markdown.html from ./pages/markdown.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/invoice.html from ./pages/invoice.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/faq.html from ./pages/faq.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/job-listing.html from ./pages/job-listing.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/users.html from ./pages/users.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tasks.html from ./pages/tasks.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/gallery.html from ./pages/gallery.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/uptime.html from ./pages/uptime.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/profile.html from ./pages/profile.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-fluid-vertical.html from ./pages/layout-fluid-vertical.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-vertical.html from ./pages/layout-vertical.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-vertical-transparent.html from ./pages/layout-vertical-transparent.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-vertical-right.html from ./pages/layout-vertical-right.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-condensed.html from ./pages/layout-condensed.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-navbar-overlap.html from ./pages/layout-navbar-overlap.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-fluid.html from ./pages/layout-fluid.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-boxed.html from ./pages/layout-boxed.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-navbar-sticky.html from ./pages/layout-navbar-sticky.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/index.html from ./pages/index.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-horizontal.html from ./pages/layout-horizontal.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-rtl.html from ./pages/layout-rtl.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-navbar-dark.html from ./pages/layout-navbar-dark.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-combo.html from ./pages/layout-combo.html (liquid)
+@tabler/preview:dev: [0] [11ty] Wrote 124 files in 36.21 seconds (292.0ms each, v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] Server at http://localhost:3000/
+@tabler/preview:dev: [0] [11ty] File added: ./pages/hr-dashboard.html
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] Output conflict: multiple input files are writing to `./dist/dashboard-crypto.html`. Use distinct `permalink` values to resolve this conflict.
+@tabler/preview:dev: [0] [11ty]   1. ./pages/hr-dashboard.html
+@tabler/preview:dev: [0] [11ty]   2. ./pages/dashboard-crypto.html (via DuplicatePermalinkOutputError)
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: (Repeated output has been truncated...)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.checkForDuplicatePermalinks (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:577:10)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.cache (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:285:8)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter._createTemplateMap (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:344:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.generateTemplates (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:376:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.write (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:425:38)
+@tabler/preview:dev: [0] [11ty]     at async Eleventy.executeBuild (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1390:19)
+@tabler/preview:dev: [0] [11ty]     at async #watch (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:965:52)
+@tabler/preview:dev: [0] [11ty]     at async watchRun (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1229:5)
+@tabler/preview:dev: [0] [11ty]     at async FSWatcher.<anonymous> (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1257:4)
+@tabler/preview:dev: [0] [11ty] Wrote 0 files (skipped 124) in 0.74 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File changed: ./pages/hr-dashboard.html
+@tabler/preview:dev: [0] [11ty] Writing ./dist/hr-dashboard.html from ./pages/hr-dashboard.html (liquid)
+@tabler/preview:dev: [0] [11ty] Wrote 1 file (skipped 124) in 2.00 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File added: ./pages/employees.html
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] Output conflict: multiple input files are writing to `./dist/users.html`. Use distinct `permalink` values to resolve this conflict.
+@tabler/preview:dev: [0] [11ty]   1. ./pages/employees.html
+@tabler/preview:dev: [0] [11ty]   2. ./pages/users.html (via DuplicatePermalinkOutputError)
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: (Repeated output has been truncated...)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.checkForDuplicatePermalinks (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:577:10)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.cache (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:285:8)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter._createTemplateMap (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:344:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.generateTemplates (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:376:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.write (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:425:38)
+@tabler/preview:dev: [0] [11ty]     at async Eleventy.executeBuild (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1390:19)
+@tabler/preview:dev: [0] [11ty]     at async #watch (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:965:52)
+@tabler/preview:dev: [0] [11ty]     at async watchRun (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1229:5)
+@tabler/preview:dev: [0] [11ty]     at async FSWatcher.<anonymous> (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1257:4)
+@tabler/preview:dev: [0] [11ty] Wrote 0 files (skipped 125) in 1.94 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File changed: ./pages/employees.html
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] 1. Having trouble writing to "./dist/employees.html" from "./pages/employees.html" (via EleventyTemplateError)
+@tabler/preview:dev: [0] [11ty] 2. ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">New Employee</a>.html" in "../shared/includes/,./pages/", file:/app/shared/includes/layout/page-header.html, line:37, col:6 (via RenderError)
+@tabler/preview:dev: [0] [11ty] 3. ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">New Employee</a>.html" in "../shared/includes/,./pages/"
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: Error: ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">New Employee</a>.html" in "../shared/includes/,./pages/"
+@tabler/preview:dev: [0] [11ty]     at Loader.lookupError (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:2803:21)
+@tabler/preview:dev: [0] [11ty]     at Loader.lookup (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:2771:20)
+@tabler/preview:dev: [0] [11ty]     at lookup.next (<anonymous>)
+@tabler/preview:dev: [0] [11ty]     at toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:590:32)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty] Wrote 0 files (skipped 125) in 1.57 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File added: ./pages/payroll-summary.html
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] Output conflict: multiple input files are writing to `./dist/invoice.html`. Use distinct `permalink` values to resolve this conflict.
+@tabler/preview:dev: [0] [11ty]   1. ./pages/payroll-summary.html
+@tabler/preview:dev: [0] [11ty]   2. ./pages/invoice.html (via DuplicatePermalinkOutputError)
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: (Repeated output has been truncated...)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.checkForDuplicatePermalinks (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:577:10)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.cache (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:285:8)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter._createTemplateMap (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:344:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.generateTemplates (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:376:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.write (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:425:38)
+@tabler/preview:dev: [0] [11ty]     at async Eleventy.executeBuild (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1390:19)
+@tabler/preview:dev: [0] [11ty]     at async #watch (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:965:52)
+@tabler/preview:dev: [0] [11ty]     at async watchRun (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1229:5)
+@tabler/preview:dev: [0] [11ty]     at async FSWatcher.<anonymous> (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1257:4)
+@tabler/preview:dev: [0] [11ty] Wrote 0 files (skipped 126) in 1.34 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File changed: ./pages/payroll-summary.html
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] 1. Having trouble writing to "./dist/payroll-summary.html" from "./pages/payroll-summary.html" (via EleventyTemplateError)
+@tabler/preview:dev: [0] [11ty] 2. ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">Run Payroll</a>.html" in "../shared/includes/,./pages/", file:/app/shared/includes/layout/page-header.html, line:37, col:6 (via RenderError)
+@tabler/preview:dev: [0] [11ty] 3. ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">Run Payroll</a>.html" in "../shared/includes/,./pages/"
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: Error: ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">Run Payroll</a>.html" in "../shared/includes/,./pages/"
+@tabler/preview:dev: [0] [11ty]     at Loader.lookupError (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:2803:21)
+@tabler/preview:dev: [0] [11ty]     at Loader.lookup (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:2771:20)
+@tabler/preview:dev: [0] [11ty]     at lookup.next (<anonymous>)
+@tabler/preview:dev: [0] [11ty]     at toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:590:32)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty] Wrote 0 files (skipped 126) in 1.10 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File added: ./pages/ai-hiring.html
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] Output conflict: multiple input files are writing to `./dist/job-listing.html`. Use distinct `permalink` values to resolve this conflict.
+@tabler/preview:dev: [0] [11ty]   1. ./pages/ai-hiring.html
+@tabler/preview:dev: [0] [11ty]   2. ./pages/job-listing.html (via DuplicatePermalinkOutputError)
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: (Repeated output has been truncated...)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.checkForDuplicatePermalinks (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:577:10)
+@tabler/preview:dev: [0] [11ty]     at TemplateMap.cache (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateMap.js:285:8)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter._createTemplateMap (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:344:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.generateTemplates (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:376:3)
+@tabler/preview:dev: [0] [11ty]     at async TemplateWriter.write (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateWriter.js:425:38)
+@tabler/preview:dev: [0] [11ty]     at async Eleventy.executeBuild (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1390:19)
+@tabler/preview:dev: [0] [11ty]     at async #watch (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:965:52)
+@tabler/preview:dev: [0] [11ty]     at async watchRun (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1229:5)
+@tabler/preview:dev: [0] [11ty]     at async FSWatcher.<anonymous> (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/Eleventy.js:1257:4)
+@tabler/preview:dev: [0] [11ty] Wrote 0 files (skipped 127) in 1.27 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File changed: ./pages/ai-hiring.html
+@tabler/preview:dev: [0] [11ty] Writing ./dist/ai-hiring.html from ./pages/ai-hiring.html (liquid)
+@tabler/preview:dev: [0] [11ty] Wrote 1 file (skipped 127) in 1.15 seconds (v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] File changed: ../shared/data/sri.json
+@tabler/docs:dev: [0] [11ty] File changed: ../shared/data/sri.json
+@tabler/docs:dev: [0] [11ty] File changed: ../shared/data/sri.json
+@tabler/docs:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/docs:dev: [0] [11ty] Cannot read properties of undefined (reading 'engine') (via TypeError)
+@tabler/docs:dev: [0] [11ty]
+@tabler/docs:dev: [0] [11ty] Original error stack trace: TypeError: Cannot read properties of undefined (reading 'engine')
+@tabler/docs:dev: [0] [11ty]     at TemplateLayout.getInputContent (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateContent.js:300:7)
+@tabler/docs:dev: [0] [11ty]     at async #read (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateContent.js:199:17)
+@tabler/docs:dev: [0] [11ty]     at async #getFrontMatterData (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateContent.js:347:12)
+@tabler/docs:dev: [0] [11ty]     at async TemplateLayout.getTemplateLayoutMapEntry (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateLayout.js:70:35)
+@tabler/docs:dev: [0] [11ty]     at async #getTemplateLayoutMap (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateLayout.js:87:18)
+@tabler/docs:dev: [0] [11ty]     at async #getData (file:///app/node_modules/.pnpm/@11ty+eleventy@3.1.0/node_modules/@11ty/eleventy/src/TemplateLayout.js:139:13)
+@tabler/docs:dev: [0] [11ty] Wrote 0 files in 0.41 seconds (v3.1.0)
+@tabler/docs:dev: [0] [11ty] You saved while Eleventy was running, let’s run again. (1 change)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/index.html from ./content/index.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/robots.txt from ./pages/robots.liquid
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sitemap.xml from ./pages/sitemap.liquid
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/plugins/figma/index.html from ./content/icons/plugins/figma.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/docs/index.html from ./pages/docs/index.html (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/index.html from ./content/illustrations/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/contents/index.html from ./content/emails/introduction/contents.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/source-html/index.html from ./content/emails/introduction/source-html.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/preact/index.html from ./content/icons/libraries/preact.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/index.html from ./content/emails/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/webfont/index.html from ./content/icons/libraries/webfont.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/plugins/index.html from ./content/icons/plugins/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/eps/index.html from ./content/icons/static-files/eps.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/contents/index.html from ./content/illustrations/introduction/contents.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/license/index.html from ./content/illustrations/introduction/license.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/svg/index.html from ./content/icons/static-files/svg.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/base/colors/index.html from ./content/ui/base/colors.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/alerts/index.html from ./content/ui/components/alerts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/base/typography/index.html from ./content/ui/base/typography.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-validation/index.html from ./content/ui/forms/form-validation.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/installation/index.html from ./content/ui/getting-started/installation.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/license/index.html from ./content/ui/getting-started/license.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/borders/index.html from ./content/ui/utilities/borders.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/page-layouts/index.html from ./content/ui/layout/page-layouts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/navbars/index.html from ./content/ui/layout/navbars.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/visually-hidden/index.html from ./content/ui/utilities/visually-hidden.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/wysiwyg/index.html from ./content/ui/components/wysiwyg.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-elements/index.html from ./content/ui/forms/form-elements.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/flags/index.html from ./content/ui/plugins/flags.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/social-icons/index.html from ./content/ui/plugins/social-icons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/compiled-html/index.html from ./content/emails/introduction/compiled-html.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/svelte/index.html from ./content/icons/libraries/svelte.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/solidjs/index.html from ./content/icons/libraries/solidjs.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/react/index.html from ./content/icons/libraries/react.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/pdf/index.html from ./content/icons/static-files/pdf.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/vue/index.html from ./content/icons/libraries/vue.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/png/index.html from ./content/icons/static-files/png.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/preview/index.html from ./content/illustrations/introduction/preview.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/customization/index.html from ./content/illustrations/introduction/customization.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/base/index.html from ./content/ui/base/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/avatars/index.html from ./content/ui/components/avatars.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/badges/index.html from ./content/ui/components/badges.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/breadcrumb/index.html from ./content/ui/components/breadcrumb.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/buttons/index.html from ./content/ui/components/buttons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/carousel/index.html from ./content/ui/components/carousel.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/divider/index.html from ./content/ui/components/divider.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/datagrid/index.html from ./content/ui/components/datagrid.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/cards/index.html from ./content/ui/components/cards.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/dropdowns/index.html from ./content/ui/components/dropdowns.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/empty/index.html from ./content/ui/components/empty.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/icons/index.html from ./content/ui/components/icons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/offcanvas/index.html from ./content/ui/components/offcanvas.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/placeholder/index.html from ./content/ui/components/placeholder.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/popover/index.html from ./content/ui/components/popover.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/modals/index.html from ./content/ui/components/modals.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/progress/index.html from ./content/ui/components/progress.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/ribbons/index.html from ./content/ui/components/ribbons.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/segmented-control/index.html from ./content/ui/components/segmented-control.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/statuses/index.html from ./content/ui/components/statuses.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/steps/index.html from ./content/ui/components/steps.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tables/index.html from ./content/ui/components/tables.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tabs/index.html from ./content/ui/components/tabs.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/toasts/index.html from ./content/ui/components/toasts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/switch-icon/index.html from ./content/ui/components/switch-icon.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tracking/index.html from ./content/ui/components/tracking.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-color-check/index.html from ./content/ui/forms/form-color-check.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-fieldset/index.html from ./content/ui/forms/form-fieldset.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-helpers/index.html from ./content/ui/forms/form-helpers.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-image-check/index.html from ./content/ui/forms/form-image-check.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-selectboxes/index.html from ./content/ui/forms/form-selectboxes.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/browser-support/index.html from ./content/ui/getting-started/browser-support.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/tooltips/index.html from ./content/ui/components/tooltips.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/customize/index.html from ./content/ui/getting-started/customize.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/download/index.html from ./content/ui/getting-started/download.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/how-to-contribute/index.html from ./content/ui/getting-started/how-to-contribute.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/timelines/index.html from ./content/ui/components/timelines.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/references/index.html from ./content/ui/getting-started/references.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/navs-tabs/index.html from ./content/ui/layout/navs-tabs.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/pagination/index.html from ./content/ui/components/pagination.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/page-headers/index.html from ./content/ui/layout/page-headers.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/payments/index.html from ./content/ui/plugins/payments.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/faq/index.html from ./content/ui/getting-started/faq.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/cursors/index.html from ./content/ui/utilities/cursors.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/interactions/index.html from ./content/ui/utilities/interactions.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/margins/index.html from ./content/ui/utilities/margins.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/vertical-align/index.html from ./content/ui/utilities/vertical-align.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/autosize/index.html from ./content/ui/components/autosize.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/charts/index.html from ./content/ui/components/charts.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/countup/index.html from ./content/ui/components/countup.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/dropzone/index.html from ./content/ui/components/dropzone.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/inline-player/index.html from ./content/ui/components/inline-player.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/range-slider/index.html from ./content/ui/components/range-slider.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/form-input-mask/index.html from ./content/ui/forms/form-input-mask.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/spinners/index.html from ./content/ui/components/spinners.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/vector-maps/index.html from ./content/ui/components/vector-maps.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/index.html from ./content/icons/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/emails/introduction/index.html from ./content/emails/introduction/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/plugins/index.html from ./content/ui/plugins/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/static-files/index.html from ./content/icons/static-files/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/illustrations/introduction/index.html from ./content/illustrations/introduction/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/layout/index.html from ./content/ui/layout/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/icons/libraries/index.html from ./content/icons/libraries/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/utilities/index.html from ./content/ui/utilities/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/index.html from ./content/ui/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/forms/index.html from ./content/ui/forms/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/getting-started/index.html from ./content/ui/getting-started/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Writing ./dist/ui/components/index.html from ./content/ui/components/index.md (liquid)
+@tabler/docs:dev: [0] [11ty] Wrote 104 files in 14.32 seconds (137.7ms each, v3.1.0)
+@tabler/docs:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in-cover.html from ./pages/sign-in-cover.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/onboarding.html from ./pages/onboarding.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/page-loader.html from ./pages/page-loader.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in-illustration.html from ./pages/sign-in-illustration.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pay.html from ./pages/pay.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/2-step-verification.html from ./pages/2-step-verification.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/forgot-password.html from ./pages/forgot-password.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/auth-lock.html from ./pages/auth-lock.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-up.html from ./pages/sign-up.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in.html from ./pages/sign-in.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/terms-of-service.html from ./pages/terms-of-service.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/trial-ended.html from ./pages/trial-ended.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/wizard.html from ./pages/wizard.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sign-in-link.html from ./pages/sign-in-link.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/2-step-verification-code.html from ./pages/2-step-verification-code.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/error-500.html from ./pages/error-500.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/error-404.html from ./pages/error-404.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/error-maintenance.html from ./pages/error-maintenance.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/index.html from ./pages/marketing/index.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/pricing.html from ./pages/marketing/pricing.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/testimonials.html from ./pages/marketing/testimonials.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/real-estate.html from ./pages/marketing/real-estate.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/text.html from ./pages/marketing/text.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/about.html from ./pages/marketing/about.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/marketing/hero.html from ./pages/marketing/hero.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/map-fullsize.html from ./pages/map-fullsize.html (liquid)
+@tabler/preview:dev: [0] [11ty] Problem writing Eleventy templates:
+@tabler/preview:dev: [0] [11ty] 1. Having trouble writing to "./dist/employees.html" from "./pages/employees.html" (via EleventyTemplateError)
+@tabler/preview:dev: [0] [11ty] 2. ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">New Employee</a>.html" in "../shared/includes/,./pages/", file:/app/shared/includes/layout/page-header.html, line:37, col:6 (via RenderError)
+@tabler/preview:dev: [0] [11ty] 3. ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">New Employee</a>.html" in "../shared/includes/,./pages/"
+@tabler/preview:dev: [0] [11ty]
+@tabler/preview:dev: [0] [11ty] Original error stack trace: Error: ENOENT: Failed to lookup "layout/header-actions/<a href="#" class="btn btn-primary">New Employee</a>.html" in "../shared/includes/,./pages/"
+@tabler/preview:dev: [0] [11ty]     at Loader.lookupError (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:2803:21)
+@tabler/preview:dev: [0] [11ty]     at Loader.lookup (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:2771:20)
+@tabler/preview:dev: [0] [11ty]     at lookup.next (<anonymous>)
+@tabler/preview:dev: [0] [11ty]     at toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:590:32)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty]     at async toPromise (/app/node_modules/.pnpm/liquidjs@10.21.1/node_modules/liquidjs/dist/liquid.node.js:598:25)
+@tabler/preview:dev: [0] [11ty] Wrote 29 files in 24.11 seconds (831.3ms each, v3.1.0)
+@tabler/preview:dev: [0] [11ty] Watching...
+@tabler/preview:dev: [0] [11ty] Writing ./dist/all-elements.html from ./pages/all-elements.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/accordion.html from ./pages/accordion.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/card-actions.html from ./pages/card-actions.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/cards.html from ./pages/cards.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/badges.html from ./pages/badges.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/cards-masonry.html from ./pages/cards-masonry.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/cookie-banner.html from ./pages/cookie-banner.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/buttons.html from ./pages/buttons.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/blank.html from ./pages/blank.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/email-inbox.html from ./pages/email-inbox.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/dropzone.html from ./pages/dropzone.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/datatables.html from ./pages/datatables.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/dropdowns.html from ./pages/dropdowns.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/colorpicker.html from ./pages/colorpicker.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/dashboard-crypto.html from ./pages/dashboard-crypto.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/icons.html from ./pages/icons.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/empty.html from ./pages/empty.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/license.html from ./pages/license.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/form-layout.html from ./pages/form-layout.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/fullcalendar.html from ./pages/fullcalendar.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/chat.html from ./pages/chat.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/inline-player.html from ./pages/inline-player.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/maps-vector.html from ./pages/maps-vector.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/music.html from ./pages/music.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pagination.html from ./pages/pagination.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/datagrid.html from ./pages/datagrid.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/maps.html from ./pages/maps.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/offcanvas.html from ./pages/offcanvas.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/photogrid.html from ./pages/photogrid.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/lightbox.html from ./pages/lightbox.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/payment-providers.html from ./pages/payment-providers.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pricing-table.html from ./pages/pricing-table.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/emails.html from ./pages/emails.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/navigation.html from ./pages/navigation.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/illustrations.html from ./pages/illustrations.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/form-elements.html from ./pages/form-elements.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/progress.html from ./pages/progress.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/modals.html from ./pages/modals.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/pricing.html from ./pages/pricing.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/scroll-spy.html from ./pages/scroll-spy.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tabs.html from ./pages/tabs.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tags.html from ./pages/tags.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/typography.html from ./pages/typography.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/lists.html from ./pages/lists.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/colors.html from ./pages/colors.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/turbo-loader.html from ./pages/turbo-loader.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/search-results.html from ./pages/search-results.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tasks-list.html from ./pages/tasks-list.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/stars-rating.html from ./pages/stars-rating.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/widgets.html from ./pages/widgets.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/toasts.html from ./pages/toasts.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/placeholder.html from ./pages/placeholder.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/charts.html from ./pages/charts.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/alerts.html from ./pages/alerts.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/logs.html from ./pages/logs.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tour.html from ./pages/tour.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/signatures.html from ./pages/signatures.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/social-icons.html from ./pages/social-icons.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/segmented-control.html from ./pages/segmented-control.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/sortable.html from ./pages/sortable.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/hr-dashboard.html from ./pages/hr-dashboard.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/changelog.html from ./pages/changelog.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/settings.html from ./pages/settings.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tables.html from ./pages/tables.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/wysiwyg.html from ./pages/wysiwyg.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/steps.html from ./pages/steps.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/card-gradients.html from ./pages/card-gradients.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/settings-plan.html from ./pages/settings-plan.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/text-features.html from ./pages/text-features.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/avatars.html from ./pages/avatars.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/markdown.html from ./pages/markdown.md (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/carousel.html from ./pages/carousel.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/flags.html from ./pages/flags.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/activity.html from ./pages/activity.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/invoice.html from ./pages/invoice.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/faq.html from ./pages/faq.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/ai-hiring.html from ./pages/ai-hiring.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/job-listing.html from ./pages/job-listing.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/tasks.html from ./pages/tasks.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/users.html from ./pages/users.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/gallery.html from ./pages/gallery.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/uptime.html from ./pages/uptime.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/profile.html from ./pages/profile.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-vertical.html from ./pages/layout-vertical.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-vertical-right.html from ./pages/layout-vertical-right.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-fluid-vertical.html from ./pages/layout-fluid-vertical.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-vertical-transparent.html from ./pages/layout-vertical-transparent.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-navbar-overlap.html from ./pages/layout-navbar-overlap.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-condensed.html from ./pages/layout-condensed.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-fluid.html from ./pages/layout-fluid.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-horizontal.html from ./pages/layout-horizontal.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-navbar-dark.html from ./pages/layout-navbar-dark.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-rtl.html from ./pages/layout-rtl.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/index.html from ./pages/index.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-boxed.html from ./pages/layout-boxed.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-navbar-sticky.html from ./pages/layout-navbar-sticky.html (liquid)
+@tabler/preview:dev: [0] [11ty] Writing ./dist/layout-combo.html from ./pages/layout-combo.html (liquid)
+Terminated
+@tabler/core:dev:  ELIFECYCLE  Command failed.
+@tabler/core:dev: [0]  ELIFECYCLE  Command failed.
+ ELIFECYCLE  Command failed with exit code 143.
+@tabler/core:dev: [1]  ELIFECYCLE  Command failed.
+@tabler/docs:dev:  ELIFECYCLE  Command failed.
+@tabler/docs:dev:  ELIFECYCLE  Command failed.
+@tabler/docs:dev: [2]  ELIFECYCLE  Command failed.
+@tabler/docs:dev: [1]  ELIFECYCLE  Command failed.
+@tabler/preview:dev:  ELIFECYCLE  Command failed.
+@tabler/preview:dev:  ELIFECYCLE  Command failed.
+ ELIFECYCLE  Command failed.
+@tabler/docs:dev: [0]  ELIFECYCLE  Command failed.
+@tabler/preview:dev: [0]  ELIFECYCLE  Command failed.
+@tabler/preview:dev: [2]  ELIFECYCLE  Command failed.
+@tabler/preview:dev: [1]  ELIFECYCLE  Command failed.
+@tabler/core:dev: [0] pnpm run watch-css exited with code SIGTERM
+@tabler/core:dev:  ELIFECYCLE  Command failed.
+@tabler/core:dev: [1] pnpm run watch-js exited with code SIGTERM
+@tabler/docs:dev: [2] pnpm run watch-css exited with code SIGTERM
+@tabler/preview:dev: [0] pnpm run watch-html exited with code 0
+@tabler/preview:dev: [2] pnpm run watch-js exited with code SIGTERM
+@tabler/preview:dev: [1] pnpm run watch-css exited with code SIGTERM
+@tabler/docs:dev: [1] pnpm run watch-js exited with code SIGTERM
+@tabler/docs:dev: [0] pnpm run watch-html exited with code SIGTERM
+
+ Tasks:    3 successful, 3 total
+Cached:    0 cached, 3 total
+  Time:    12m41.005s

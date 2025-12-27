@@ -1,0 +1,259 @@
+---
+title: HR Dashboard
+page-header: HR Dashboard
+page-menu: dashboards.hr
+page-libs: [apexcharts]
+layout: default
+permalink: hr-dashboard.html
+---
+
+<div class="row row-cards">
+   <div class="col-12">
+      <div class="row row-cards">
+         <div class="col-12 col-md-6 col-xxl">
+            <div class="card">
+               <div class="card-body">
+                  <div class="row">
+                     <div class="col mt-0">
+                        <h5 class="card-title">Total Employees</h5>
+                     </div>
+                     <div class="col-auto">
+                        {% include "ui/avatar.html" icon="users" %}
+                     </div>
+                  </div>
+                  <div class="mb-1">
+                     <span class="h3">1,254</span>
+                  </div>
+                  <div class="mb-0">
+                     <span class="text-success">+5%</span>
+                     <span class="text-muted">Since last month</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="col-12 col-md-6 col-xxl">
+            <div class="card">
+               <div class="card-body">
+                  <div class="row">
+                     <div class="col mt-0">
+                        <h5 class="card-title">Open Positions</h5>
+                     </div>
+                     <div class="col-auto">
+                        {% include "ui/avatar.html" icon="briefcase" %}
+                     </div>
+                  </div>
+                  <div class="mb-1">
+                     <span class="h3">12</span>
+                  </div>
+                  <div class="mb-0">
+                     <span class="text-danger">-2</span>
+                     <span class="text-muted">Since last week</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="col-12 col-md-6 col-xxl">
+            <div class="card">
+               <div class="card-body">
+                  <div class="row">
+                     <div class="col mt-0">
+                        <h5 class="card-title">New Hires (Month)</h5>
+                     </div>
+                     <div class="col-auto">
+                        {% include "ui/avatar.html" icon="user-plus" %}
+                     </div>
+                  </div>
+                  <div class="mb-1">
+                     <span class="h3">25</span>
+                  </div>
+                  <div class="mb-0">
+                     <span class="text-success">+10%</span>
+                     <span class="text-muted">Since last month</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="col-12 col-md-6 col-xxl">
+            <div class="card">
+               <div class="card-body">
+                  <div class="row">
+                     <div class="col mt-0">
+                        <h5 class="card-title">Pending Approvals</h5>
+                     </div>
+                     <div class="col-auto">
+                        {% include "ui/avatar.html" icon="clipboard-check" %}
+                     </div>
+                  </div>
+                  <div class="mb-1">
+                     <span class="h3">5</span>
+                  </div>
+                  <div class="mb-0">
+                     <span class="text-muted">2 new</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="col-12 col-md-6 col-xxl">
+            <div class="card">
+               <div class="card-body">
+                  <div class="row">
+                     <div class="col mt-0">
+                        <h5 class="card-title">Payroll (Current)</h5>
+                     </div>
+                     <div class="col-auto">
+                        {% include "ui/avatar.html" icon="cash" %}
+                     </div>
+                  </div>
+                  <div class="mb-1">
+                     <span class="h3">$1.2M</span>
+                  </div>
+                  <div class="mb-0">
+                     <span class="text-muted">Next payout: 1st July</span>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div class="col-12">
+      <div class="row row-cards">
+         <div class="col-12 col-lg-5">
+            <div class="card">
+               <div class="card-header">
+                  <h5 class="card-title mb-0">Recent Hires</h5>
+                  <div class="card-actions">
+                     {% include "ui/card-dropdown.html" %}
+                  </div>
+               </div>
+               <table class="table card-table table-striped">
+                  <thead>
+                     <tr>
+                        <th>Employee Name</th>
+                        <th>Department</th>
+                        <th class="d-none d-xl-table-cell">Role</th>
+                        <th class="d-none d-xl-table-cell text-end">Start Date</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     <tr>
+                        <td>John Doe</td>
+                        <td>Engineering</td>
+                        <td class="d-none d-xl-table-cell">Frontend Developer</td>
+                        <td class="d-none d-xl-table-cell text-end">2024-06-15</td>
+                     </tr>
+                     <tr>
+                        <td>Jane Smith</td>
+                        <td>Marketing</td>
+                        <td class="d-none d-xl-table-cell">Marketing Manager</td>
+                        <td class="d-none d-xl-table-cell text-end">2024-06-10</td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+
+         <div class="col-12 col-lg-7">
+            <div class="card">
+               <div class="card-header">
+                  <h5 class="card-title mb-0">Employee Growth</h5>
+                  <div class="card-actions">
+                     {% include "ui/nav-segmented.html" items="1m,3m,6m,1y" name="timeframe" size="sm" default=2 %}
+                  </div>
+               </div>
+                <div class="card-body">
+                   {% include "ui/chart.html" chart-id="dashboard-hr-employee-growth" type="line" height=28 %}
+                </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div class="col-12">
+      <div class="row row-cards">
+         <div class="col-12 col-lg-12 col-xxl-3">
+            <div class="card">
+               <div class="card-header">
+                  <h5 class="card-title mb-0">Quick Actions</h5>
+                  <div class="card-actions">
+                  </div>
+               </div>
+
+               <div class="card-body">
+                  <div class="d-grid">
+                     <button type="button" class="btn btn-primary mb-3">Add New Employee</button>
+                     <button type="button" class="btn btn-secondary mb-3">Create New Role</button>
+                     <button type="button" class="btn btn-outline-success">Run Payroll</button>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="col-12 col-lg-6 col-xxl">
+            <div class="card">
+               <div class="card-header">
+                  <h5 class="card-title mb-0">Open Positions</h5>
+                  <div class="card-actions">
+                     <button class="btn btn-sm">View all</button>
+                  </div>
+               </div>
+               <table class="table card-table table-striped">
+                  <thead>
+                     <tr>
+                        <th>Position</th>
+                        <th class="d-none d-xl-table-cell">Department</th>
+                        <th>Posted On</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     <tr>
+                        <td>Senior Backend Engineer</td>
+                        <td class="d-none d-xl-table-cell">Engineering</td>
+                        <td>2024-05-20</td>
+                     </tr>
+                     <tr>
+                        <td>Product Designer</td>
+                        <td class="d-none d-xl-table-cell">Design</td>
+                        <td>2024-06-01</td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+
+         <div class="col-12 col-lg-6 col-xxl">
+            <div class="card">
+               <div class="card-header">
+                  <h5 class="card-title mb-0">Upcoming Anniversaries</h5>
+                  <div class="card-actions">
+                     <button class="btn btn-sm">View all</button>
+                  </div>
+               </div>
+               <table class="table card-table table-striped">
+                  <thead>
+                     <tr>
+                        <th>Employee</th>
+                        <th class="d-none d-xl-table-cell">Anniversary Date</th>
+                        <th>Years of Service</th>
+                     </tr>
+                  </thead>
+                   <tbody>
+                     <tr>
+                        <td>Alice Johnson</td>
+                        <td class="d-none d-xl-table-cell">2024-07-01</td>
+                        <td>3 Years</td>
+                     </tr>
+                     <tr>
+                        <td>Bob Williams</td>
+                        <td class="d-none d-xl-table-cell">2024-07-05</td>
+                        <td>1 Year</td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>

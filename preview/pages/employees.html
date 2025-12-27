@@ -1,0 +1,90 @@
+---
+layout: default
+title: Employee Management
+page-header: Employee Management
+page-header-actions: '<a href="#" class="btn btn-primary">New Employee</a>'
+page-header-description: 1-18 of 413 people
+page-menu: extra.employees
+permalink: employees.html
+---
+
+<div class="row row-cards">
+	<div class="col-12">
+		<div class="card">
+			<div class="table-responsive">
+				<table class="table table-vcenter card-table">
+					<thead>
+						<tr>
+							<th>Employee Name</th>
+							<th>Employee ID</th>
+							<th>Department</th>
+							<th>Role</th>
+							<th>Status</th>
+							<th class="w-1"></th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td >
+								<div class="d-flex py-1 align-items-center">
+									<span class="avatar me-2" style="background-image: url(./static/avatars/000m.jpg)"></span>
+									<div class="flex-fill">
+										<div class="font-weight-medium">John Doe</div>
+										<div class="text-secondary"><a href="#" class="text-reset">johndoe@example.com</a></div>
+									</div>
+								</div>
+							</td>
+							<td class="text-secondary">EMP-001</td>
+							<td class="text-secondary">Engineering</td>
+							<td class="text-secondary">Frontend Developer</td>
+							<td><span class="badge bg-success-lt">Active</span></td>
+							<td>
+								<a href="#">Edit</a>
+							</td>
+						</tr>
+						<tr>
+							<td >
+								<div class="d-flex py-1 align-items-center">
+									<span class="avatar me-2" style="background-image: url(./static/avatars/001f.jpg)"></span>
+									<div class="flex-fill">
+										<div class="font-weight-medium">Jane Smith</div>
+										<div class="text-secondary"><a href="#" class="text-reset">janesmith@example.com</a></div>
+									</div>
+								</div>
+							</td>
+							<td class="text-secondary">EMP-002</td>
+							<td class="text-secondary">Marketing</td>
+							<td class="text-secondary">Marketing Manager</td>
+							<td><span class="badge bg-success-lt">Active</span></td>
+							<td>
+								<a href="#">Edit</a>
+							</td>
+						</tr>
+						<tr>
+							<td >
+								<div class="d-flex py-1 align-items-center">
+									<span class="avatar me-2" style="background-image: url(./static/avatars/002m.jpg)"></span>
+									<div class="flex-fill">
+										<div class="font-weight-medium">Peter Jones</div>
+										<div class="text-secondary"><a href="#" class="text-reset">peterjones@example.com</a></div>
+									</div>
+								</div>
+							</td>
+							<td class="text-secondary">EMP-003</td>
+							<td class="text-secondary">Sales</td>
+							<td class="text-secondary">Account Executive</td>
+							<td><span class="badge bg-danger-lt">Inactive</span></td>
+							<td>
+								<a href="#">Edit</a>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="d-flex mt-4">
+	{% include "ui/pagination.html" class="ms-auto" %}
+</div>

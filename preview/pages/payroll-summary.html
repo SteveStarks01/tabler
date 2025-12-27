@@ -1,0 +1,90 @@
+---
+layout: default
+title: Payroll Summary
+page-header: Payroll Summary
+page-header-actions: '<a href="#" class="btn btn-primary">Run Payroll</a>'
+page-header-description: June 2024
+page-menu: extra.payroll
+permalink: payroll-summary.html
+---
+
+<div class="row row-cards">
+	<div class="col-12">
+		<div class="card">
+			<div class="table-responsive">
+				<table class="table table-vcenter card-table">
+					<thead>
+						<tr>
+							<th>Employee Name</th>
+							<th>Gross Salary</th>
+							<th>Deductions</th>
+							<th>Net Salary</th>
+							<th>Pay Date</th>
+							<th class="w-1"></th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td >
+								<div class="d-flex py-1 align-items-center">
+									<span class="avatar me-2" style="background-image: url(./static/avatars/000m.jpg)"></span>
+									<div class="flex-fill">
+										<div class="font-weight-medium">John Doe</div>
+										<div class="text-secondary"><a href="#" class="text-reset">johndoe@example.com</a></div>
+									</div>
+								</div>
+							</td>
+							<td class="text-secondary">$5,000.00</td>
+							<td class="text-secondary">$500.00</td>
+							<td class="text-secondary">$4,500.00</td>
+							<td class="text-secondary">2024-06-30</td>
+							<td>
+								<a href="#">View</a>
+							</td>
+						</tr>
+						<tr>
+							<td >
+								<div class="d-flex py-1 align-items-center">
+									<span class="avatar me-2" style="background-image: url(./static/avatars/001f.jpg)"></span>
+									<div class="flex-fill">
+										<div class="font-weight-medium">Jane Smith</div>
+										<div class="text-secondary"><a href="#" class="text-reset">janesmith@example.com</a></div>
+									</div>
+								</div>
+							</td>
+							<td class="text-secondary">$6,000.00</td>
+							<td class="text-secondary">$600.00</td>
+							<td class="text-secondary">$5,400.00</td>
+							<td class="text-secondary">2024-06-30</td>
+							<td>
+								<a href="#">View</a>
+							</td>
+						</tr>
+						<tr>
+							<td >
+								<div class="d-flex py-1 align-items-center">
+									<span class="avatar me-2" style="background-image: url(./static/avatars/002m.jpg)"></span>
+									<div class="flex-fill">
+										<div class="font-weight-medium">Peter Jones</div>
+										<div class="text-secondary"><a href="#" class="text-reset">peterjones@example.com</a></div>
+									</div>
+								</div>
+							</td>
+							<td class="text-secondary">$4,500.00</td>
+							<td class="text-secondary">$450.00</td>
+							<td class="text-secondary">$4,050.00</td>
+							<td class="text-secondary">2024-06-30</td>
+							<td>
+								<a href="#">View</a>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="d-flex mt-4">
+	{% include "ui/pagination.html" class="ms-auto" %}
+</div>
