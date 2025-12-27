@@ -1,0 +1,29 @@
+[
+  {
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "avatar": "./static/avatars/000m.jpg",
+    "employee_id": "EMP-001",
+    "department": "Engineering",
+    "role": "Frontend Developer",
+    "status": "Active"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "janesmith@example.com",
+    "avatar": "./static/avatars/001f.jpg",
+    "employee_id": "EMP-002",
+    "department": "Marketing",
+    "role": "Marketing Manager",
+    "status": "Active"
+  },
+  {
+    "name": "Peter Jones",
+    "email": "peterjones@example.com",
+    "avatar": "./static/avatars/002m.jpg",
+    "employee_id": "EMP-003",
+    "department": "Sales",
+    "role": "Account Executive",
+    "status": "Inactive"
+  }
+]

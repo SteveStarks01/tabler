@@ -1,0 +1,2 @@
+Backend server is running on http://localhost:8080
+Error: ENOENT: no such file or directory, stat '/app/preview/dist/index.html'
